@@ -1,0 +1,21 @@
+# Core
+torch
+transformers
+datasets
+accelerate          # required by the Hugging Face Trainer
+
+# Mech interp
+transformer-lens    # hooks, activation caching, patching
+einops
+jaxtyping           # tensor shape annotations
+
+# Fine-tuning
+peft                # LoRA
+
+# Notebooks and plotting
+jupyterlab
+ipywidgets
+plotly
+matplotlib
+pandas
+tqdm
